@@ -1,38 +1,44 @@
-  # Hi! I'm Léo Benaducci
+# Olá! Sou o Léo Benaducci 👋
 
-- Back-end Developer
-- Computer Engineering Student
+**Desenvolvedor Back-end Sênior** · Java · Spring Boot · Microsserviços · Kafka
 
-### About me:
+Gosto de arquitetura de software: entender o problema de verdade, desenhar a solução e planejar como o sistema vai evoluir. Valorizo código bem escrito e decisões técnicas bem fundamentadas, e estou sempre estudando para melhorar.
 
-Passionate about technology. I'm currently graduating in Computer Engineering, I work as a back-end developer with a focus on Java and Spring Boot.
+🎓 Formado em Engenharia de Computação
 
-<div style="display: inline_block"><br>
-  <img src="https://github-readme-stats.vercel.app/api?username=Leo-Benaducci&show_icons=true&include_all_commits=true&theme=transparent" alt="Leo Benaducci's GitHub Stats" height="150em" align="center"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leo-Benaducci&layout=compact&theme=transparent" alt="Most Used Languages" height="150em" align="center"/>
-</div>
+## O que eu faço
 
-## Languages and tools
+- APIs e microsserviços em **Java** e **Spring Boot**
+- Mensageria e processamento assíncrono com **Kafka**
+- Evolução de sistemas legados: modernizar sem parar o que já funciona
+- Domínio fiscal brasileiro: **NF-e, CT-e** e outros documentos fiscais eletrônicos
+- Deploy e operação de serviços em servidores **Linux**
+- Gosto de ensinar: já fui instrutor de pessoas que estavam migrando para a área de desenvolvimento
 
-<div style="display: inline_block"><br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain.svg" height="40"/>
-</div>
+## Sempre estudando
 
-#
+Domain-Driven Design · Arquitetura Hexagonal · Event Storming · SOLID · Arquitetura de Software
+
+## Stack
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## Sobre este perfil
+
+Meu trabalho profissional fica em repositórios privados, por isso a atividade pública aqui é pequena. Meus projetos pessoais vão aparecer aqui conforme forem publicados.
+
+## Contato
 
 <a href="https://linkedin.com/in/leo-benaducci" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:lbenaducci.dev@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://discord.com/users/597494255958884363" target="_blank">
-  <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" />
-</a>
-<a href="https://wakatime.com/@080f41c7-f7d7-48c0-adb3-1dc158585be8" target="_blank">
-  <img src="https://wakatime.com/badge/user/080f41c7-f7d7-48c0-adb3-1dc158585be8.svg?style=for-the-badge" alt="Total time coded since Mar 23 2022" />
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
 </a>
