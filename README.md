@@ -1,5 +1,4 @@
-# Olá! Sou o Léo Benaducci 👋
-
+# Olá! Sou o Léo Benaducci
 **Desenvolvedor Back-end Sênior** · Java · Spring Boot · Microsserviços · Kafka
 
 Gosto de arquitetura de software: entender o problema de verdade, desenhar a solução e planejar como o sistema vai evoluir. Valorizo código bem escrito e decisões técnicas bem fundamentadas, e estou sempre estudando para melhorar.
